@@ -2,7 +2,5 @@
 
 PhD researcher in the STATML CDT at **Imperial College London**. Previously completed an M.Sc. in Mathematical Modelling and Scientific Computing at the **University of Oxford**.
 
-My work focuses on **probabilistic machine learning**, **Bayesian sequential decision-making**, **optimisation & loss-landscape geometry**, and **scientific machine learning**.
+I am interested in how expensive simulations and multi-level testing can better inform decisions about a top-level system. Have completed prior research in Bayesian sequential experimental design, scientific ML, and optimisation geometry.
 
-- **Stack:** Python · PyTorch · NumPy / SciPy · JAX · LaTeX
-- **Links:** [LinkedIn](https://www.linkedin.com/in/seannwhite)
